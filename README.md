@@ -1,1 +1,4 @@
 # The-WhiteHats-
+I am Anne Olivia (25BCE0523) from CSE Core. 
+I want to join WhiteHats because it’s a great platform to learn and grow in cybersecurity with like‑minded peers. Being part of the club will give me hands‑on exposure to real technical tasks, teamwork opportunities, and a chance to apply concepts beyond the classroom. I believe it will help me strengthen both my practical skills and my problem‑solving mindset.
+I recently read about the XZ Utils supply chain attack in 2026, where attackers compromised a widely used open‑source compression tool. This incident was alarming because it showed how even trusted software libraries can be targeted, potentially affecting countless systems worldwide. It highlighted the importance of securing the software supply chain and carefully auditing dependencies.
